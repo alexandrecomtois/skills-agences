@@ -1,0 +1,14 @@
+{
+  "name": "skills-agences",
+  "owner": { "name": "Alexandre Comtois" },
+  "metadata": { "description": "Des skills gratuits en français pour les agences du Québec. Une tâche par skill.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "audit-video",
+      "description": "Audite une vidéo courte et remplit un tableau : accroche, rythme, appel à l'action, son et texte à l'écran.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/audit-video"]
+    }
+  ]
+}
